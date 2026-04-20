@@ -1,0 +1,84 @@
+h1 {
+       color: white;
+       font-size: 50px;
+       margin-bottom: 40px;
+       margin-left: 20px;
+}
+
+body {
+       background-color: rgb(16, 16, 61);
+}
+
+h2 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h3 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h4 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h5 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h6 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h7 {
+       color: white;
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+h8 {
+       color: rgb(255, 0, 0);
+       font-size: 24px;
+       margin-left: 20px;
+       margin-top: 0;
+}
+
+img {
+       scale: calc(2);
+       width: 300px;
+       height: 300px;
+       margin-left: 1410px;
+}
+
+.metin {
+       color: white;
+       font-size: 30px;
+}
+
+.metin:hover {
+       color: red;
+}
+
+.kutu {
+       background-color: yellow;
+       border: 4px  black;
+       padding: 15px;
+       margin: 10px;
+       width: 300px;
+       border-radius: 45px;
+}
